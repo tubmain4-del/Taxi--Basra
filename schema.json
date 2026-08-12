@@ -1,0 +1,48 @@
+{
+  "users": {
+    "USER_UID_123": {
+      "name": "علي أحمد",
+      "phone": "+9647700000000",
+      "userType": "passenger", 
+      "createdAt": "2026-08-12T10:00:00Z"
+    },
+    "DRIVER_UID_456": {
+      "name": "محمد جاسم",
+      "phone": "+9647800000000",
+      "userType": "driver",
+      "carDetails": {
+        "model": "Toyota Corolla",
+        "plateNumber": "A-12345",
+        "color": "Yellow"
+      },
+      "createdAt": "2026-08-12T10:15:00Z"
+    }
+  },
+  "driver_locations": {
+    "DRIVER_UID_456": {
+      "latitude": 30.5081,
+      "longitude": 47.8169,
+      "bearing": 180.0,
+      "updatedAt": 1718191200
+    }
+  },
+  "rides": {
+    "RIDE_ID_789": {
+      "passengerId": "USER_UID_123",
+      "driverId": "DRIVER_UID_456",
+      "status": "accepted",
+      "pickup": {
+        "address": "العباسية، البصرة",
+        "latitude": 30.5100,
+        "longitude": 47.8200
+      },
+      "dropoff": {
+        "address": "تايمز سكوير مول، البصرة",
+        "latitude": 30.5250,
+        "longitude": 47.8100
+      },
+      "fare": 5000,
+      "createdAt": 1718191500
+    }
+  }
+}
